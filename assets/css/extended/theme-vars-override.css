@@ -3,6 +3,14 @@
     --code-bg: rgb(245, 245, 245);
 }
 
+.profile_inner > span {
+    text-wrap: balance;
+}
+
+.profile_inner > span a {
+    color: light-dark(#aa450e, #ff914f);
+}
+
 .profile a {
     text-decoration: none;
     color: #ED742E;
