@@ -1,6 +1,6 @@
 baseURL: 'https://kaizenmusings.com/'
 languageCode: 'en-us'
-title: "Kaizen Musings - Writings by Taylan Pince, Digital Strategy and Product Leader"
+title: "Kaizen Musings | Taylan Pince, SVP Engineering at Polygon"
 theme: 'PaperMod'
 copyright: "© Taylan Pince"
 pagination:
@@ -55,7 +55,7 @@ params:
         - books
         - films
     title: "Kaizen Musings"
-    description: "Notes on digital strategy, product, team leadership, software, gaming and travel by Taylan Pince, Digital Strategy and Product Leader"
+    description: "Taylan Pince, SVP Engineering at Polygon, leads the Agglayer and Wallet teams and built Primer and Pennyworth, two AI tools for reviewing documents and managing agents."
     author: "Taylan Pince"
     images: ["avatar-wide.png"]
     label:
@@ -72,11 +72,13 @@ params:
 
     profileMode:
         enabled: true
-        title: "Kaizen Musings"
-        subtitle: >
-            Writings on [product](tags/product-management), [team leadership](tags/team-leadership),
-            [electronics](tags/electronics), [games](tags/games), [books](books) and [travel](tags/travel)
-            by Taylan Pince
+        title: "Taylan Pince"
+        subtitle: |-
+            I’m SVP Engineering at Polygon, where I lead the [Agglayer and Wallet teams](/post/about/#engineering-at-polygon).\
+            I built [Primer and Pennyworth](/post/about/#primer-and-pennyworth), two AI tools that now help teams at Polygon
+            review documents and manage agents.\
+            I write about [team leadership](/tags/team-leadership/), [product](/tags/product-management/),
+            [electronics](/tags/electronics/), [games](/tags/games/), [books](/books/) and [travel](/tags/travel/).
         imageUrl: "avatar-square.png"
         imageTitle: "Kaizen Musings - Taylan Pince"
         imageWidth: 160
@@ -89,6 +91,6 @@ params:
     - name: "github"
       url: "https://github.com/taylanpince/"
     - name: "CV"
-      url: "files/taylan_pince_digital_strategy_product_leader_resume.pdf"
+      url: "/files/taylan_pince_engineering_leader_resume.pdf"
     - name: "Email"
       url: "mailto:taylanpince@gmail.com"
