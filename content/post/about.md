@@ -7,7 +7,7 @@ cover:
     image: "covers/about.jpg"
     alt: "Pince family in Portugal"
 ---
-I’m Taylan Pince, a software engineer who’s spent the last 25-odd years building products and, increasingly, the engineering teams behind them.
+I’m Taylan Pince, a software engineer who’s spent the last 25-odd years building products and leading the engineering teams behind them.
 
 I’ve lived in three countries so far and moved between Europe and North America four times. I currently live in sunny Barcelona, Spain with my two daughters and lovely wife. This location appears to be permanent. For now.
 
@@ -17,7 +17,7 @@ I’m **SVP Engineering at Polygon**, where I lead the Agglayer and Wallet teams
 
 Before we launched [Agglayer 1.0](https://polygon.technology/blog/agglayer-v1), a transfer from a connected chain back to Ethereum took about 90 minutes to settle. We got that down to **under 15 minutes**. Going in the other direction takes less than two minutes.
 
-Our [Wallet team](https://polygon.technology/wallets) launched both custodial and non-custodial wallets with several partners as part of Polygon’s Open Money Stack (OMS). Developers can use the same API whether their customers control their own funds or work with a licensed custodian. [Bennu](https://polygon.technology/blog/bennu-live-polygon-open-money-stack) and [Nuvera](https://polygon.technology/blog/nuvera-polygon-oms-stablecoin-settlement) are two examples of companies using OMS for cross-border payments.
+Our [Wallet team](https://polygon.technology/wallets) launched both custodial and non-custodial wallets with several partners as part of Polygon’s Open Money Stack (OMS). Developers can use the same API whether their customers control their own funds or work with a licensed custodian.
 
 ## Primer and Pennyworth
 
@@ -27,13 +27,23 @@ I also built [**Pennyworth**](https://github.com/taylanpince/pennyworth) on top 
 
 After a two-minute demo at a Polygon all-hands, I had dozens of people asking me how to install Pennyworth. Our CTO took it on as an official project and we now have a team working on rolling it out across the company.
 
-## Sequence, Pera Wallet and Hipo
+## From Algorand to Polygon
 
-I joined Polygon in February 2026 when it [acquired Sequence](https://www.polygon.technology/blog/how-sequence-makes-non-custodial-smart-wallets-practical-for-production-payments). I’d been **CTO at Sequence** since November 2023, leading a team of 40 across engineering, product and developer relations. We launched Sequence Embedded Wallets and Trails, which lets people make payments across blockchains without having to move funds between networks themselves.
+I’ve been working on wallet technology for the last six years. I built the first wallet on Algorand with the team at Hipo. In February 2022 we relaunched it as **Pera Wallet**.
 
-I was **CEO at Pera Wallet** from January 2022 to August 2023. In 16 months we grew from 200,000 to 650,000 active customers. With automated testing in place, our mobile team was able to ship two fully tested releases a month.
+Between the original Algorand Wallet and Pera, we grew from zero to **650,000 active customers**. I was **CEO at Pera Wallet** from January 2022 to August 2023 and hired and mentored our marketing team. We worked closely with the Algorand community.
 
-Earlier on, I co-founded [Hipo](https://hipolabs.com), a digital product agency where we built the first iOS and Android apps for Robinhood. We grew to 65 people across 12 time zones. I wrote about [some of the things we tried](/post/on-remote-teams/) when we went from working out of the same office in Istanbul to working remotely, including a fairly unsuccessful attempt at recreating the office in Minecraft.
+In May 2022 we launched a [series of collectible NFTs](https://blog.perawallet.app/algorand-governance-nfts-by-pera-end-of-period-3-8ea4b42b06) for people who participated in Algorand governance. By the end of June people had claimed over 6,000 of them.
+
+In November 2023 I joined Sequence as **CTO** and started working on Sequence Wallet. I led a team of 40 across engineering, product and developer relations. We launched Sequence Embedded Wallets and Trails, which lets people make payments across blockchains without having to move funds between networks themselves.
+
+I joined Polygon in February 2026 when it [acquired Sequence](https://www.polygon.technology/blog/how-sequence-makes-non-custodial-smart-wallets-practical-for-production-payments). The technology we built for Sequence Wallet became the foundation of the wallet infrastructure in Polygon’s Open Money Stack.
+
+## Hipo
+
+Earlier in my career, I co-founded [Hipo](https://hipolabs.com), a digital product agency. We built the first iOS and Android apps for Robinhood and worked with quite a few other startups and companies over the years, including Fieldguide, Moment, Avocare, Unwrapit, Aventri, Keen Home, Bauer, Occipital, Tyndale and Muse.
+
+We grew to 65 people across 12 time zones. I wrote about [some of the things we tried](/post/on-remote-teams/) when we went from working out of the same office in Istanbul to working remotely, including a fairly unsuccessful attempt at recreating the office in Minecraft.
 
 You can find the rest of my work history in [my résumé (PDF)](/files/taylan_pince_engineering_leader_resume.pdf).
 
